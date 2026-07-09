@@ -303,7 +303,7 @@ const Singleservices = (props) => {
             <meta property="og:type" content="website" />
             <meta
               property="og:image"
-              content="https://immutable-studio.co.uk/1-removebg-preview.OTVxQdl4.webp"
+              content="https://www.immutable-studio.co.uk/1-removebg-preview.OTVxQdl4.webp"
             />
           </Helmet>
         </HelmetProvider>
