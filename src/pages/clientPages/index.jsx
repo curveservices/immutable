@@ -9,6 +9,7 @@ import garland from "../../assets/images/garland.mp4";
 import vive from "../../assets/images/vive.mp4";
 import hollows from "../../assets/images/hollows.mp4";
 import learners from "../../assets/images/little-learners1.mp4";
+import pbb from "../../assets/images/PBB.mp4";
 import LazyVideo from '../../components/LazyVideo';
 import Socials from '../../components/socials';
 import Button from '../../components/button';
@@ -17,6 +18,7 @@ import CallToAction from '../../components/CTA';
 import './index.scss';
 import useScrollStates from '../../components/scrollState';
 const videoMap = {
+  pbb: pbb,
   learners: learners,
   hollows: hollows,
   tutor: tutor,
@@ -92,7 +94,6 @@ const ClientPage = () => {
           <h2 className="main-title">
             {clientData.product} for {clientData.client}
           </h2>
-          <p>{clientData.p1}</p>
 
           <div className="top-container">
             <div className="second-text">
@@ -101,13 +102,13 @@ const ClientPage = () => {
               <p>{clientData.p3}</p>
               <p>{clientData.p6}</p>
             </div>
-            <div className="image-container scrolling-mobiles">
+            <div className="image-container scrolling-mobiles steps-container">
               <div className="square-shape" />
               {[clientData.img4, clientData.img5, clientData.img6].map(
                 (img, i) => (
                   <div
                     key={i}
-                    className="mobile-frame"
+                    className="mobile-frame steps-card"
                     onMouseEnter={(e) => {
                       const imgEl = e.currentTarget.querySelector("img");
                       const frameHeight = e.currentTarget.offsetHeight;
@@ -136,18 +137,18 @@ const ClientPage = () => {
             <div className="cirlce-shape" />
           </div>
 
-          <div className="">
+          <div className="second-container">
             <div className="">
               <i className="subtitle">Our Approach</i>
               <p>{clientData.p4}</p>
               <p>{clientData.p5}</p>
             </div>
-            <div className="img-container scrolling-imgs">
+            <div className="img-container-desktop scrolling-imgs steps-container">
               {[clientData.img1, clientData.img2, clientData.img3].map(
                 (img, i) => (
                   <div
                     key={i}
-                    className="scroll-frame"
+                    className="scroll-frame steps-card"
                     onMouseEnter={(e) => {
                       const imgEl = e.currentTarget.querySelector("img");
                       const frameHeight = e.currentTarget.offsetHeight;

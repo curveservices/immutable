@@ -21,6 +21,7 @@
         }
         p {
           color: var(--second-section);
+          width: 500px;
         }
         .link {
           font-size: 1.3rem;
@@ -44,6 +45,16 @@
           object-fit: cover;
         }
        
+    }
+    .reverse {
+      .video-player {
+          aspect-ratio: 16 / 9;
+          overflow: hidden;
+          max-width: 100%;
+          width: auto;
+          height: auto;
+          object-fit: cover;
+        }
     }
     .container-footer {
       display: flex;
@@ -72,6 +83,9 @@
         padding: 1rem;
         .text-box {
           padding-right: 0rem;
+          p {
+            width: initial;
+          }
           .link {
             font-size: 1rem;
             margin-bottom: 1rem;
@@ -96,6 +110,9 @@
           width: 100%;
           margin: 2rem 4rem 2rem 0rem;
           line-height: 1.4;
+          p {
+            width: initial;
+          }
         }
       }
     }

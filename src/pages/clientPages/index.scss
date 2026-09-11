@@ -1,13 +1,25 @@
 .client-page {
     .image-container {
         position: relative;
+        .steps-container {
+                .steps-card {
+                    animation: fadeInUp 1s backwards;
+                }
+        
+                @for $i from 1 through 10 {
+        
+                    .steps-card:nth-child(#{$i}) {
+                        animation-delay: #{0.4s + ($i * 0.2s)};
+                    }
+                }
+            }
     }
     .top-container {
         justify-content: flex-start;
-        padding-top: 5rem;
+        padding-top: 1rem;
     }
     .text {
-        width: 80%;
+        width: 50%;
     }
     
     .scrolling-imgs {
@@ -16,6 +28,17 @@
         gap: 3rem;
         margin-top: 2rem;
         cursor: pointer;
+    }
+
+    .second-container {
+        display: flex;
+        flex-direction: column;
+        gap: 3rem;
+    }
+    
+    .img-container-desktop {
+        display: flex;
+        flex-wrap: wrap;
     }
 
     .mac-top-bar {
@@ -49,8 +72,8 @@
     }
 
     .scroll-frame {
-        width: 400px;
-        height: 280px;
+        width: 600px;
+        height: 380px;
         overflow: hidden;
         position: relative;
         border-radius: 5px;
@@ -67,12 +90,11 @@
     .scrolling-mobiles {
         display: flex;
         justify-content: center;
-        margin-top: 2rem;
     }
 
     .mobile-frame {
-        width: 160px;
-        height: 350px;
+        width: 260px;
+        height: 530px;
         overflow: hidden;
         border-radius: 16px;
         background: #fff;
@@ -111,6 +133,12 @@
         .scrolling-imgs {
             flex-wrap: wrap;
             width: 350px;
+        }
+        .second-container {
+            align-items: center;
+        }
+        .scroll-frame {
+            height: 260px;
         }
     
         .mobile-frame {
