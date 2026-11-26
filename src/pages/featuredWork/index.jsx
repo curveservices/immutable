@@ -70,6 +70,7 @@ const FeaturedWork = () => {
                   link="https://calendly.com/immutable-studio/website-consultancy?month=2024-05"
                   noreferer
                   color="#000"
+                  background="var(--second)"
                 />
                 <Button
                   text="Discovery form"

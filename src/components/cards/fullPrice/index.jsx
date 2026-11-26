@@ -88,6 +88,8 @@ const PriceCard = (props) => {
                 <Button
                   link={props.link}
                   text="Start now"
+                  color="var(--#second)"
+                  background="var(--main)"
                 />
               </div>
             </div>

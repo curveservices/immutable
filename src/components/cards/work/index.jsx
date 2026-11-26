@@ -70,7 +70,9 @@ const WorkCard = (props) => {
         </div>
 
         <div className="btn-container">
-          <Button text="Our Portfolio" link="/portfolio" color="#000" />
+          <Button text="Our Portfolio" link="/portfolio" color="#000"
+            background="var(--second)"
+          />
           <Button
             text="Discovery Form"
             link="/discovery-form"

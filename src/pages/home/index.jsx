@@ -90,6 +90,7 @@ const Home = () => {
                   text="call us"
                   target="_blank"
                   color="#000"
+                  background="var(--second)"
                 />
                 <Button
                   link="discovery-form"

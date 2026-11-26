@@ -44,7 +44,12 @@ const Singleservices = (props) => {
               <p>{props.HeroP}</p>
               <p>{props.HeroH2}</p>
               <div className="btn-container">
-                <Button text="Discovery Form" link="/discovery-form" />
+                <Button
+                  text="Discovery Form"
+                  link="/discovery-form"
+                  color="#000"
+                  background="var(--second)"
+                />
                 <Button
                   target="_blank"
                   text="book a call"

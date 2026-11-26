@@ -81,7 +81,8 @@ const ClientPage = () => {
                 text="View Site"
                 link={clientData.link}
                 target="_blank"
-                noreferer
+                color="#000"
+                background="var(--second)"
               />
             </div>
           </div>

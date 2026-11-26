@@ -17,6 +17,7 @@ const CallToAction = () => {
           link="https://calendly.com/immutable-studio/website-consultancy"
           target="_blank"
           color="#000"
+          background="var(--second)"
         />
         <Button
           text="Discovery Form"

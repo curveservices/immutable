@@ -62,6 +62,7 @@ const Services = () => {
                   text="Get Started"
                   link="/discovery-form"
                   color="#000"
+                  background="var(--second)"
                 />
                 <Button
                   text="book a call"

@@ -44,8 +44,13 @@ const SingleAssistant = (props) => {
             <div className="text-box">
               <h1>{props.heroTitle}</h1>
               <div className="btn-container">
-                <Button text="Start Now" link="/discovery-form" />
-                <Button text="Contact Us" link="/contact" />
+                <Button
+                  text="Start Now"
+                  link="/discovery-form"
+                  color="#000"
+                  background="var(--second)"
+                />
+                <Button text="Contact Us" link="/contact" background="var(--main)"/>
               </div>
             </div>
           </div>
@@ -136,13 +141,10 @@ const SingleAssistant = (props) => {
         <section className="forth-section">
           <div className="forth-inner">
             <h2 style={{ color: "#fff" }}>OUR AI ASSISTANT PRICES</h2>
-            <PriceCard
-              name="ChatBots"
-              link="/discovery-form"
-            />
+            <PriceCard name="ChatBots" link="/discovery-form" />
           </div>
         </section>
-          <CallToAction />
+        <CallToAction />
       </div>
       <HelmetProvider></HelmetProvider>
     </>

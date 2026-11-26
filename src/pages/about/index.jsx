@@ -44,15 +44,21 @@ const About = () => {
             <div className="text-box">
               <h1 className="title">About Us</h1>
               <p>
-                We are a proud south east London design studio based in Greenwich, specialising in
-                website design, development, and SEO solutions.
+                We are a proud south east London design studio based in
+                Greenwich, specialising in website design, development, and SEO
+                solutions.
               </p>
               <p>
-                Created in 2022, we have been delivering amazing websites and online
-                solutions ever since.
+                Created in 2022, we have been delivering amazing websites and
+                online solutions ever since.
               </p>
               <div className="btn-container">
-                <Button link="/contact" text="Contact us" />
+                <Button
+                  link="/contact"
+                  text="Contact us"
+                  color="#000"
+                  background="var(--second)"
+                />
                 <Button
                   link="https://calendly.com/immutable-studio/website-consultancy"
                   noreferer
