@@ -17,27 +17,32 @@
     animation: fadeIn 1.5s;
     h1 {
       font-size: 48px;
+      font-family: var(--heading);
       font-weight: normal;
       margin: 0;
+      letter-spacing: -0.04em;
     }
     h2 {
       font-size: 40px;
       font-weight: normal;
       margin: 1rem 0;
+      letter-spacing: -0.04em;
     }
     h3 {
       font-size: 24px;
       font-weight: 600;
       margin: 0;
       padding: 0.5rem 0;
+      letter-spacing: -0.04em;
     }
     h4 {
       margin: 0;
     }
     p {
       font-size: 16px;
-      font-family: 'Poppins', serif !important;
+      font-family: var(--body);
       margin: 0;
+      letter-spacing: 2px;
       padding: 0.5rem 0;
       animation: fadeIn 2.5s forwards;
     }

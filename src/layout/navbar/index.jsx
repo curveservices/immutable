@@ -129,9 +129,7 @@ const Navbar = () => {
       <Button
         text="Contact Us"
         link="/contact"
-        background="#fff"
-        color="#000"
-        boxShadow="none"
+        background="var(--main)"
         onClick={() => setShowNav(false)}
       />
       <Socials

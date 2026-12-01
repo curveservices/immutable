@@ -6,9 +6,22 @@
   --second-section: #193563;
   --second: #f0f0f0;
   --services-link: radial-gradient(#6a9eda, 40%, #2d5fe1);
+  /* FONTS */
+  --heading: "Inter", serif;;
+  --body: "Poppins", serif;
+  /* BORDER */
+  --button-border: 1px solid #ffffff40;
+
+  /* BOX SHADOW */
   --global: 0px 10px 40px 0px rgba(0, 0, 0, 0.2);
   --box: 0px 0px 10px 3px #afceff46;
   --button-shadow: 0px 10px 20px rgba(0, 0, 0, 0.5);
+  --button:
+    inset 0 1.2px 0 #ffffff59, inset 0 -2px 0 #0003, 0 1px 6px #0006,
+    0 8px 24px -6px #1b4d99;
+
+  /* SHADOW HOVER */
+  --button-hover: inset 0 2px 4px #0004;
 }
 * {
   box-sizing: border-box;
@@ -22,7 +35,6 @@ html {
 }
 body {
   margin: 0;
-  letter-spacing: 2.5px;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
   -moz-oxs-font-smoothing: grayscale;

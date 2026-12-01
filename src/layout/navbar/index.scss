@@ -6,7 +6,8 @@ header {
   z-index: 9999;
   padding: 0rem 4.8rem;
   color: #fff;
-  font-family: "Inter", sans-serif;
+  font-family: var(--heading);
+  font-size: 18px;
   background: transparent;
   transition: all 1s;
   cursor: pointer;

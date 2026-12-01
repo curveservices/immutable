@@ -1,0 +1,467 @@
+
+.portfolio {
+    width: 100%;
+
+    // ----------------------------------------
+    // FILTERS
+    // ----------------------------------------
+
+    &__filters {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 50px;
+    }
+
+    &__filter {
+        position: relative;
+        padding: 10px 18px;
+        border: 1px solid rgba(0, 0, 0, 0.45);
+        box-shadow: var(--button);
+        border-radius: 50px;
+        background: transparent;
+        color: var(--second);
+        font-family: inherit;
+        font-size: 0.85rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+        &:hover,
+        &.active {
+            background: var(--second);
+            border-color: #9d9d9d;
+            color: #000;
+            box-shadow: var(--button-hover);
+        }
+
+        &:focus-visible {
+            outline: 2px solid currentColor;
+            outline-offset: 4px;
+        }
+    }
+
+    // ----------------------------------------
+    // GALLERY
+    // ----------------------------------------
+
+    &__gallery {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+    }
+
+    &__item {
+        width: 100%;
+        min-width: 0;
+    }
+
+    // ----------------------------------------
+    // PROJECT CONTAINER
+    // ----------------------------------------
+
+    &__project {
+        position: relative;
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 7;
+        min-height: 460px;
+        overflow: hidden;
+        background: #252525;
+        color: #fff;
+        text-decoration: none;
+        isolation: isolate;
+
+        // ----------------------------------------
+        // VIDEO BACKGROUND
+        // ----------------------------------------
+
+        .portfolio__image {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            transition: transform 1s cubic-bezier(0.2, 0.7, 0.2, 1);
+        }
+
+        // ----------------------------------------
+        // IMAGE PLACEHOLDER
+        // ----------------------------------------
+
+        .portfolio__image-placeholder {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #333;
+            color: #fff;
+        }
+
+        // ----------------------------------------
+        // DARK OVERLAY
+        // ----------------------------------------
+
+        .portfolio__overlay {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            background: linear-gradient(
+                90deg,
+                rgba(0, 0, 0, 0.85) 0%,
+                rgba(0, 0, 0, 0.45) 55%,
+                rgba(0, 0, 0, 0.05) 100%
+            );
+            opacity: 0;
+            transition: opacity 0.55s ease;
+        }
+
+        // ----------------------------------------
+        // PROJECT DETAILS
+        // ----------------------------------------
+
+        .portfolio__details {
+            position: absolute;
+            inset: 0;
+            z-index: 2;
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 30px;
+            padding: clamp(25px, 5vw, 55px);
+            opacity: 0;
+            transform: translateY(25px);
+            transition:
+                opacity 0.55s ease,
+                transform 0.85s cubic-bezier(0.2, 0.7, 0.2, 1);
+        }
+
+        .portfolio__details-text {
+            max-width: 750px;
+
+            h2 {
+                margin: 12px 0;
+                color: #fff;
+                font-size: clamp(2rem, 4vw, 3rem);
+                font-weight: 600;
+                line-height: 1.05;
+                letter-spacing: -0.04em;
+            }
+
+            p {
+                max-width: 550px;
+                margin: 0;
+                color: rgba(255, 255, 255, 0.85);
+                font-size: clamp(0.9rem, 1.2vw, 1rem);
+                font-weight: 600;
+                line-height: 1.6;
+            }
+        }
+
+        .portfolio__category {
+            display: inline-block;
+            color: #fff;
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        // ----------------------------------------
+        // ARROW
+        // ----------------------------------------
+
+        .portfolio__arrow {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            width: 58px;
+            height: 58px;
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            border-radius: 50%;
+            color: #fff;
+            font-size: 1.8rem;
+            transition:
+                all 1.55s ease;
+        }
+
+        // ----------------------------------------
+        // IMAGE COVER
+        // ----------------------------------------
+
+        .portfolio__cover {
+            position: absolute;
+            inset: 0;
+            z-index: 3;
+            overflow: hidden;
+            background: #252525;
+            animation-duration: 0.45s;
+            animation-fill-mode: forwards;
+            animation-timing-function: ease-in-out;
+            pointer-events: none;
+        }
+
+        .portfolio__cover-image {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            background: var(--second-section);
+        }
+
+        // ----------------------------------------
+        // PROJECT NUMBER
+        // ----------------------------------------
+
+        .portfolio__number {
+            position: absolute;
+            top: 25px;
+            left: 30px;
+            z-index: 1;
+            color: #fff;
+            box-shadow: var(--button);
+            width: 80px;
+            height: 80px;
+            padding: 0 14px;
+            border-radius: 50%;
+            font-family: var(--heading);
+            font-size: 3rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            letter-spacing: -4px;
+        }
+
+        // ----------------------------------------
+        // HOVER EFFECT
+        // ----------------------------------------
+
+        &:hover,
+        &:focus-visible {
+
+            .portfolio__cover {
+                animation-name: fadeOutLeft;
+            }
+
+            .portfolio__number {
+                animation: fadeOutLeft 0.35s;
+                opacity: 0;
+            }
+
+            .portfolio__image {
+                transform: scale(1.06);
+            }
+
+            .portfolio__overlay {
+                opacity: 1;
+            }
+
+            .portfolio__details {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+            .portfolio__arrow {
+                background: #fff;
+                color: #171717;
+                transform: rotate(45deg);
+            }
+        }
+
+        &:focus-visible {
+            outline: 3px solid #171717;
+            outline-offset: 4px;
+        }
+    }
+
+    // ----------------------------------------
+    // EMPTY STATE
+    // ----------------------------------------
+
+    &__empty {
+        padding: 60px 20px;
+        text-align: center;
+        color: #777;
+    }
+}
+
+// ----------------------------------------
+// TABLET
+// ----------------------------------------
+
+@media (max-width: 1032px) {
+    .portfolio {
+
+        &__project {
+            aspect-ratio: 16 / 9;
+            min-height: 440px;
+
+            .portfolio__overlay {
+                opacity: 1;
+                background: linear-gradient(
+                    30deg,
+                    rgba(0, 0, 0, 0.8) 15%,
+                    rgba(0, 0, 0, 0.1) 100%
+                );
+            }
+
+            .portfolio__details {
+                padding: 22px;
+                opacity: 1;
+                transform: none;
+            }
+
+            .portfolio__details-text {
+                h2 {
+                    font-size: 1.7rem;
+                }
+
+                p {
+                    font-size: 0.85rem;
+                }
+            }
+
+            .portfolio__number {
+                top: 15px;
+                left: 15px;
+                font-size: 2rem;
+                width: 60px;
+                height: 60px;
+            }
+        }
+        // Keep the cover visible on touch devices
+        .portfolio__cover {
+            z-index: inherit;
+            animation: none !important;
+        }
+    }
+}
+
+// ----------------------------------------
+// MOBILE
+// ----------------------------------------
+
+@media (max-width: 600px) {
+    .portfolio {
+
+        &__filters {
+            gap: 8px;
+            margin-bottom: 30px;
+        }
+
+        &__filter {
+            padding: 8px 13px;
+            font-size: 0.78rem;
+        }
+
+        &__gallery {
+            grid-template-columns: 1fr;
+            gap: 0;
+        }
+
+
+        &__project {
+            aspect-ratio: 4 / 3;
+            min-height: 480px;
+
+            .portfolio__overlay {
+                opacity: 1;
+                background: linear-gradient(
+                    30deg,
+                    rgba(0, 0, 0, 0.8) 5%,
+                    rgba(0, 0, 0, 0.1) 100%
+                );
+            }
+
+            .portfolio__details {
+                padding: 22px;
+                opacity: 1;
+                transform: none;
+            }
+
+            .portfolio__details-text {
+                h2 {
+                    font-size: 1.6rem;
+                }
+
+                p {
+                    font-size: 12px;
+                }
+            }
+
+            .portfolio__category {
+                font-size: 0.65rem;
+                letter-spacing: 1.5px;
+            }
+
+            .portfolio__arrow {
+                width: 42px;
+                height: 42px;
+                font-size: 1.3rem;
+            }
+
+            .portfolio__number {
+                top: 15px;
+                left: 15px;
+                font-size: 2rem;
+                width:60px;
+                height: 60px;
+            }
+
+            // Keep the cover visible on touch devices
+            .portfolio__cover{
+                z-index: inherit;
+                animation: none !important;
+            }
+        }
+    }
+}
+
+// ----------------------------------------
+// TOUCH DEVICES
+// ----------------------------------------
+
+@media (hover: none) {
+    .portfolio__project {
+
+        .portfolio__cover {
+            animation: none !important;
+        }
+
+        .portfolio__overlay {
+            opacity: 1;
+        }
+
+        .portfolio__details {
+            opacity: 1;
+            transform: none;
+        }
+    }
+}
+
+// ----------------------------------------
+// REDUCED MOTION
+// ----------------------------------------
+
+@media (prefers-reduced-motion: reduce) {
+
+    .portfolio__project,
+    .portfolio__image,
+    .portfolio__overlay,
+    .portfolio__details,
+    .portfolio__arrow,
+    .portfolio__filter {
+        transition: none !important;
+    }
+
+    .portfolio__cover {
+        animation: none !important;
+    }
+}

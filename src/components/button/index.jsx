@@ -6,7 +6,7 @@ const Button = ({
   link,
   background,
   color,
-  fontSize = 16,
+  fontSize,
   boxShadow,
   target,
   type = "button",
@@ -18,7 +18,7 @@ const Button = ({
   const buttonStyle = {
     background,
     color,
-    fontSize: `${fontSize}px`,
+    fontSize,
     boxShadow,
   };
 

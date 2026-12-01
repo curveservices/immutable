@@ -1,21 +1,20 @@
 .flat-btn {
   text-transform: capitalize;
-  letter-spacing: 4px;
-  font-family: 'Poppins', sans-serif;
-  font-weight: 600;
-  border: none;
-  text-decoration: none;
-  text-align: center;
-  padding: 10px 15px;
-  float: left;
-  border-radius: 5px;
-  min-width: fit-content;
-  box-shadow: var(--button-shadow);
+  letter-spacing: 2px;
+  font-family: inherit;
+  font-weight: 500;
+  font-size: 0.8rem;
+  width: fit-content;
+  border: var(--button-border);
+  padding: 11px 22px;
+  border-radius: 50px;
+  box-shadow: var(--button);
   transition: all 0.3s ease-in-out;
   cursor: pointer;
   &:hover {
     transform: translateY(-1px);
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+    box-shadow: var(--button-hover);
+    // border-color: var(--second);
   }
 }
 a {
@@ -24,6 +23,10 @@ a {
 }
 @media screen and (max-width: 768px) {
   .flat-btn {
-    font-size: 11px;
+    margin-top: 1rem;
+    padding: 11px 15px;
+    font-size: 12px;
+    text-align: center;
+    text-wrap: nowrap;
   }
 }
