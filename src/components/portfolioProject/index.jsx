@@ -10,6 +10,7 @@ import morfbot from "../../assets/images/morfbot.mp4";
 import garland from "../../assets/images/garland.mp4";
 import vive from "../../assets/images/vive.mp4";
 import festival from "../../assets/images/telehill-fest.mp4";
+import kaleidoscope from "../../assets/images/kaleidoscope.mp4";
 
 const videoMap = {
   pbb,

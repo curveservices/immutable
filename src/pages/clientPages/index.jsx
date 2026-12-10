@@ -11,6 +11,7 @@ import hollows from "../../assets/images/hollows.mp4";
 import learners from "../../assets/images/little-learners1.mp4";
 import pbb from "../../assets/images/PBB1.mp4";
 import festival from "../../assets/images/telehill-fest.mp4";
+import kaleidoscope from "../../assets/images/kaleidoscope.mp4";
 import LazyVideo from '../../components/LazyVideo';
 import Socials from '../../components/socials';
 import Button from '../../components/button';
