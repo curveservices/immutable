@@ -27,6 +27,7 @@ const videoMap = {
   garland: garland,
   vive: vive,
   festival: festival,
+  kaleidoscope: kaleidoscope,
 };
 
 const ClientPage = () => {

@@ -20,6 +20,7 @@ const videoMap = {
   garland,
   vive,
   festival,
+  kaleidoscope,
 };
 
 const filters = [
