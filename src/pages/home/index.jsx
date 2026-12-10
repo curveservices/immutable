@@ -216,7 +216,7 @@ const Home = () => {
             />
             <meta
               name="keywords"
-              content="Website, Website Design, Website Development, Web design, AI Solutions, website management services, creative web design london,
+              content="Website, Website Design, Website Development, Web design, web design studio website management services, creative web design london,
                Chatbot, web design greenwich, web design London, web design in Greenwich, london web studio, 
                custom website design services in London, AI chatbot solutions for small businesses in Greenwich,
                web design agency in South East London, web design agency in London, web design agency in Greenwich,"
@@ -234,7 +234,10 @@ const Home = () => {
               property="og:image"
               content="https://www.immutable-studio.co.uk/1-removebg-preview.OTVxQdl4.webp"
             />
-            <meta property="og:url" content="https://www.immutable-studio.co.uk" />
+            <meta
+              property="og:url"
+              content="https://www.immutable-studio.co.uk"
+            />
             <meta property="og:type" content="website" />
             <script type="application/ld+json">
               {`
