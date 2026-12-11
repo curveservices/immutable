@@ -29,6 +29,7 @@ const filters = [
   "Arts & Culture",
   "Business",
   "Community",
+  "Education",
   "Music",
 ];
 

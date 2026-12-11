@@ -23,7 +23,6 @@
   padding: 4rem 0rem;
 }
 .flip-card {
-  background-color: transparent;
   width: 400px;
   height: 400px;
   perspective: 1000px;
@@ -55,7 +54,7 @@
     border-radius: 5px;
   }
   .flip-card-front {
-    box-shadow: var(--box);
+    box-shadow: var(--button);
     img {
       width: 400px;
       height: 400px;
@@ -79,6 +78,7 @@
     transform: rotateY(180deg);
     padding: 4rem 1rem;
     position: relative;
+    box-shadow: var(--button-shadow);
     .card-back-image {
       position: absolute;
       top: 0;
@@ -105,7 +105,7 @@
     .btn-container {
       position: relative;
       z-index: 2;
-      font-family: "Poppins", sans-serif;
+      font-family: var(--body);
     }
     .name {
       font-size: 2rem;
